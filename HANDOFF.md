@@ -1,6 +1,6 @@
 # HANDOFF.md: stan prac i zadania dla następnej sesji Claude
 
-Stan na 2026-11-27. Wszystkie commity są na GitHubie (Xmind404), drzewo i local manifest są
+Stan na 2026-11-29 (port wstrzymany, patrz sekcja 2b). Wszystkie commity są na GitHubie (Xmind404), drzewo i local manifest są
 zgodne z GitHubem (sprawdzone dla wszystkich 13 repo). Ten plik mówi, **co odtworzyć, co
 sprawdzić i co zrobić dalej**. Szczegóły: `PORTING.md` (delta Lineage-BBKey2, decyzje D1–D6) i
 `FEATURES.md` (funkcje, statusy, testy na telefonie).
@@ -132,6 +132,36 @@ frameworks/base, frameworks/native, Bluetooth (kompilowały się w buildzie bez 
   `Failed to parse JSON: Line 1, Column 1`. Lek: usunąć wskazany plik i zbudować cel ponownie.
 - Szybka weryfikacja bez pełnego builda: `sh out/siso_failed_commands.sh` uruchamia ponownie
   krok, który padł (po poprawce źródła).
+
+## 2b. Pierwsze próby na telefonie (2026-11-28/29): stan w chwili wstrzymania
+
+Właściciel wstrzymał port 2026-11-29 i wrócił na 22.2. Stan na telefonie:
+
+| Etap | Wynik | Commit |
+|---|---|---|
+| Instalacja przez sideload | E1001: brak /dev/block/by-name → **naprawione** | sdm660-common `c67987d` (androidboot.boot_devices) |
+| ADB/sideload w recovery | „unauthorized”, losowa widoczność → **naprawione** | `c4cebc7` (sys.usb.controller), `cc6b79d` (ro.adb.secure.recovery=0); sideload: `adb wait-for-sideload sideload <zip>` |
+| Pierwszy start, FBE `ice` (v1, FSCRYPT_MODE_PRIVATE) | `enablefilecrypto_failed` (także permissive) | — |
+| FBE `aes-256-xts:aes-256-cts:v2+inlinecrypt_optimized` | brak błędu FBE, ale **wieczne logo / restart po ~3 min, brak ADB** (także permissive) | `c53cde2` |
+| Kolejne próby (bez czekania na qseecomd `b28a815`, FBE w warstwie FS bez inlinecrypt `eae553f`, kernel bez LTO `572a9af19d98`, programowy KeyMint+Gatekeeper `4a798bd`/vendor `a7fb73f`) | nadal pętla na logo | — |
+
+**Nie ustalono przyczyny pętli** – brak logu z nieudanego startu (kernel bez pstore, ADB systemu startuje
+później). Następny krok przy wznowieniu: jeden odczyt logów przez `/cache` (skrypt diagnostyczny +
+boot permissive, wymuszony restart do recovery nie kasuje /cache; ADB w recovery działa od razu), albo
+dodanie ramoops w DT (potrzebny wolny adres RAM).
+
+**Fakty o sprzęcie ustalone po drodze:** pamięć eMMC (`androidboot.bootdevice=c0c4000.sdhci`,
+system = mmcblk0p73), ICE na eMMC ma 32-bitowy DUN; bootloader zgłasza `verifiedbootstate=green`
+mimo odblokowania; blokuje `fastboot erase` i `fastboot boot`; dane Keymastera w persist właściciela
+są usunięte, certyfikaty BlackBerry wygasły.
+
+**Referencja:** nghoang290390-dotcom/android_device_blackberry_* (lineage-24.0, deklaruje działający
+start): FBE v2 inlinecrypt_optimized, programowy Keymaster 4.0 + Gatekeeper, **SELinux permissive
+na stałe**, kernel bez LTO, DT: fstab first_stage_mount, CMA 128 MB, ipa_smmu_wlan włączone,
+kamera camera_v2-legacy. Klon w ~/android/ref-nghoang.
+
+**Do przemyślenia przy wznowieniu:** `WITH_ADB_INSECURE=true` tylko na czas bring-upu; czy wrócić do
+sprzętowego Keymastera (jeśli persist da się odtworzyć); fingerprint z programowym KeyMint.
 
 ## 3. Pierwsza kompilacja: gdzie spodziewać się błędów
 
