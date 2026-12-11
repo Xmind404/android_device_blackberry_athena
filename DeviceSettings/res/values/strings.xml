@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="device_settings_title">BlackBerry keyboard</string>
-    <string name="device_settings_summary">Keyboard features and backlight settings</string>
+    <string name="device_settings_title" translatable="false">BlackBerry</string>
+    <string name="device_settings_summary">Keyboard and backlight</string>
+
+    <string name="keyboard_category">Keyboard</string>
 
     <string name="keyboard_pin_input_title">Keyboard PIN input</string>
     <string name="keyboard_pin_input_summary">Type lockscreen PIN using physical keyboard</string>

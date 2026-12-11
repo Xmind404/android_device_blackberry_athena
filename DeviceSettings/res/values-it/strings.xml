@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Tastiera e retroilluminazione</string>
+
+    <string name="keyboard_category">Tastiera</string>
+
+    <string name="keyboard_pin_input_title">Inserimento PIN da tastiera</string>
+    <string name="keyboard_pin_input_summary">Digita il PIN della schermata di blocco con la tastiera fisica</string>
+
+    <string name="show_ime_title">Consenti tastiera sullo schermo</string>
+    <string name="show_ime_summary">Mostra la tastiera virtuale anche quando è collegata la tastiera fisica</string>
+
+    <string name="ime_switcher_shortcut_title">Scorciatoia per cambiare tastiera</string>
+    <string name="ime_switcher_shortcut_summary">Combinazione di tasti per aprire la scelta del metodo di immissione</string>
+
+    <string name="ime_shortcut_alt_enter">Alt + Invio</string>
+    <string name="ime_shortcut_shift_space">Maiusc + Spazio</string>
+    <string name="ime_shortcut_ctrl">Tasto Ctrl</string>
+    <string name="ime_shortcut_sym">Tasto SYM</string>
+
+    <string name="backlight_category">Retroilluminazione</string>
+    <string name="keyboard_adaptive_brightness_title">Luminosità adattiva della tastiera</string>
+    <string name="keyboard_adaptive_brightness_summary">La retroilluminazione della tastiera segue la luminosità dello schermo e si spegne con lo schermo luminoso</string>
+    <string name="keyboard_brightness_title">Luminosità della tastiera</string>
+    <string name="keyboard_brightness_summary">Livello di luminosità della retroilluminazione della tastiera</string>
+    <string name="button_adaptive_brightness_title">Luminosità adattiva dei pulsanti</string>
+    <string name="button_adaptive_brightness_summary">La retroilluminazione dei pulsanti di navigazione segue la luminosità dello schermo</string>
+    <string name="button_brightness_title">Luminosità dei pulsanti</string>
+    <string name="button_brightness_summary">Livello di luminosità dei pulsanti di navigazione</string>
+    <string name="button_timeout_title">Timeout retroilluminazione pulsanti</string>
+    <string name="button_timeout_summary">Tempo prima che la retroilluminazione dei pulsanti si spenga</string>
+    <string name="button_only_when_pressed_title">Illumina solo alla pressione</string>
+    <string name="button_only_when_pressed_summary">Illumina i pulsanti solo quando vengono premuti (richiede un timeout)</string>
+
+    <string name="timeout_disabled">Disattivato</string>
+    <string name="timeout_1s">1 secondo</string>
+    <string name="timeout_2s">2 secondi</string>
+    <string name="timeout_5s">5 secondi</string>
+    <string name="timeout_10s">10 secondi</string>
+    <string name="timeout_always">Sempre acceso</string>
+</resources>

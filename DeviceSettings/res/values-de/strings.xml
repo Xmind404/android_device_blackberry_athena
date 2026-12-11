@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Tastatur und Beleuchtung</string>
+
+    <string name="keyboard_category">Tastatur</string>
+
+    <string name="keyboard_pin_input_title">PIN-Eingabe per Tastatur</string>
+    <string name="keyboard_pin_input_summary">Sperrbildschirm-PIN über die physische Tastatur eingeben</string>
+
+    <string name="show_ime_title">Bildschirmtastatur zulassen</string>
+    <string name="show_ime_summary">Bildschirmtastatur auch bei verbundener Hardwaretastatur anzeigen</string>
+
+    <string name="ime_switcher_shortcut_title">Tastenkürzel für Eingabemethode</string>
+    <string name="ime_switcher_shortcut_summary">Tastenkombination zum Öffnen der Eingabemethodenauswahl</string>
+
+    <string name="ime_shortcut_alt_enter">Alt + Eingabe</string>
+    <string name="ime_shortcut_shift_space">Umschalt + Leertaste</string>
+    <string name="ime_shortcut_ctrl">Strg-Taste</string>
+    <string name="ime_shortcut_sym">SYM-Taste</string>
+
+    <string name="backlight_category">Beleuchtung</string>
+    <string name="keyboard_adaptive_brightness_title">Adaptive Tastaturhelligkeit</string>
+    <string name="keyboard_adaptive_brightness_summary">Die Tastaturbeleuchtung folgt der Bildschirmhelligkeit und schaltet sich bei hellem Bildschirm aus</string>
+    <string name="keyboard_brightness_title">Tastaturhelligkeit</string>
+    <string name="keyboard_brightness_summary">Helligkeit der Tastaturbeleuchtung</string>
+    <string name="button_adaptive_brightness_title">Adaptive Tastenhelligkeit</string>
+    <string name="button_adaptive_brightness_summary">Die Beleuchtung der Navigationstasten folgt der Bildschirmhelligkeit</string>
+    <string name="button_brightness_title">Tastenhelligkeit</string>
+    <string name="button_brightness_summary">Helligkeit der Navigationstasten</string>
+    <string name="button_timeout_title">Zeitlimit der Tastenbeleuchtung</string>
+    <string name="button_timeout_summary">Zeit, bis sich die Tastenbeleuchtung ausschaltet</string>
+    <string name="button_only_when_pressed_title">Nur beim Drücken beleuchten</string>
+    <string name="button_only_when_pressed_summary">Tastenbeleuchtung nur beim Drücken anzeigen (erfordert ein Zeitlimit)</string>
+
+    <string name="timeout_disabled">Deaktiviert</string>
+    <string name="timeout_1s">1 Sekunde</string>
+    <string name="timeout_2s">2 Sekunden</string>
+    <string name="timeout_5s">5 Sekunden</string>
+    <string name="timeout_10s">10 Sekunden</string>
+    <string name="timeout_always">Immer an</string>
+</resources>

@@ -1,25 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <SwitchPreference
-        android:key="keyboard_pin_input"
-        android:title="@string/keyboard_pin_input_title"
-        android:summary="@string/keyboard_pin_input_summary"
-        android:defaultValue="true" />
+    <PreferenceCategory
+        android:key="keyboard_category"
+        android:title="@string/keyboard_category">
 
-    <SwitchPreference
-        android:key="show_ime_with_hard_keyboard"
-        android:title="@string/show_ime_title"
-        android:summary="@string/show_ime_summary"
-        android:defaultValue="true" />
+        <SwitchPreference
+            android:key="keyboard_pin_input"
+            android:title="@string/keyboard_pin_input_title"
+            android:summary="@string/keyboard_pin_input_summary"
+            android:defaultValue="true" />
 
-    <ListPreference
-        android:key="ime_switcher_shortcut"
-        android:title="@string/ime_switcher_shortcut_title"
-        android:summary="@string/ime_switcher_shortcut_summary"
-        android:entries="@array/ime_switcher_shortcut_entries"
-        android:entryValues="@array/ime_switcher_shortcut_values"
-        android:defaultValue="0" />
+        <SwitchPreference
+            android:key="show_ime_with_hard_keyboard"
+            android:title="@string/show_ime_title"
+            android:summary="@string/show_ime_summary"
+            android:defaultValue="true" />
+
+        <ListPreference
+            android:key="ime_switcher_shortcut"
+            android:title="@string/ime_switcher_shortcut_title"
+            android:summary="@string/ime_switcher_shortcut_summary"
+            android:entries="@array/ime_switcher_shortcut_entries"
+            android:entryValues="@array/ime_switcher_shortcut_values"
+            android:defaultValue="0" />
+
+    </PreferenceCategory>
 
     <PreferenceCategory
         android:key="backlight_category"

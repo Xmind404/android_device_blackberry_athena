@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Teclado y retroiluminación</string>
+
+    <string name="keyboard_category">Teclado</string>
+
+    <string name="keyboard_pin_input_title">Introducir el PIN con el teclado</string>
+    <string name="keyboard_pin_input_summary">Escribir el PIN de la pantalla de bloqueo con el teclado físico</string>
+
+    <string name="show_ime_title">Permitir teclado en pantalla</string>
+    <string name="show_ime_summary">Mostrar el teclado virtual aunque el teclado físico esté conectado</string>
+
+    <string name="ime_switcher_shortcut_title">Atajo para cambiar de teclado</string>
+    <string name="ime_switcher_shortcut_summary">Combinación de teclas para abrir el selector de método de entrada</string>
+
+    <string name="ime_shortcut_alt_enter">Alt + Intro</string>
+    <string name="ime_shortcut_shift_space">Mayús + Espacio</string>
+    <string name="ime_shortcut_ctrl">Tecla Ctrl</string>
+    <string name="ime_shortcut_sym">Tecla SYM</string>
+
+    <string name="backlight_category">Retroiluminación</string>
+    <string name="keyboard_adaptive_brightness_title">Brillo adaptable del teclado</string>
+    <string name="keyboard_adaptive_brightness_summary">La retroiluminación del teclado sigue el brillo de la pantalla y se apaga con la pantalla brillante</string>
+    <string name="keyboard_brightness_title">Brillo del teclado</string>
+    <string name="keyboard_brightness_summary">Nivel de brillo de la retroiluminación del teclado</string>
+    <string name="button_adaptive_brightness_title">Brillo adaptable de los botones</string>
+    <string name="button_adaptive_brightness_summary">La retroiluminación de los botones de navegación sigue el brillo de la pantalla</string>
+    <string name="button_brightness_title">Brillo de los botones</string>
+    <string name="button_brightness_summary">Nivel de brillo de los botones de navegación</string>
+    <string name="button_timeout_title">Tiempo de retroiluminación de los botones</string>
+    <string name="button_timeout_summary">Tiempo hasta que se apaga la retroiluminación de los botones</string>
+    <string name="button_only_when_pressed_title">Iluminar solo al pulsar</string>
+    <string name="button_only_when_pressed_summary">Iluminar los botones solo al pulsarlos (requiere un tiempo configurado)</string>
+
+    <string name="timeout_disabled">Desactivado</string>
+    <string name="timeout_1s">1 segundo</string>
+    <string name="timeout_2s">2 segundos</string>
+    <string name="timeout_5s">5 segundos</string>
+    <string name="timeout_10s">10 segundos</string>
+    <string name="timeout_always">Siempre encendido</string>
+</resources>

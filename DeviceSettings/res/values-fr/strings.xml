@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Clavier et rétroéclairage</string>
+
+    <string name="keyboard_category">Clavier</string>
+
+    <string name="keyboard_pin_input_title">Saisie du code PIN au clavier</string>
+    <string name="keyboard_pin_input_summary">Saisir le code PIN de l\'écran de verrouillage avec le clavier physique</string>
+
+    <string name="show_ime_title">Autoriser le clavier à l\'écran</string>
+    <string name="show_ime_summary">Afficher le clavier virtuel même lorsque le clavier physique est connecté</string>
+
+    <string name="ime_switcher_shortcut_title">Raccourci de changement de clavier</string>
+    <string name="ime_switcher_shortcut_summary">Combinaison de touches pour ouvrir le choix du mode de saisie</string>
+
+    <string name="ime_shortcut_alt_enter">Alt + Entrée</string>
+    <string name="ime_shortcut_shift_space">Maj + Espace</string>
+    <string name="ime_shortcut_ctrl">Touche Ctrl</string>
+    <string name="ime_shortcut_sym">Touche SYM</string>
+
+    <string name="backlight_category">Rétroéclairage</string>
+    <string name="keyboard_adaptive_brightness_title">Luminosité adaptative du clavier</string>
+    <string name="keyboard_adaptive_brightness_summary">Le rétroéclairage du clavier suit la luminosité de l\'écran et s\'éteint lorsque l\'écran est lumineux</string>
+    <string name="keyboard_brightness_title">Luminosité du clavier</string>
+    <string name="keyboard_brightness_summary">Niveau de luminosité du rétroéclairage du clavier</string>
+    <string name="button_adaptive_brightness_title">Luminosité adaptative des boutons</string>
+    <string name="button_adaptive_brightness_summary">Le rétroéclairage des boutons de navigation suit la luminosité de l\'écran</string>
+    <string name="button_brightness_title">Luminosité des boutons</string>
+    <string name="button_brightness_summary">Niveau de luminosité des boutons de navigation</string>
+    <string name="button_timeout_title">Délai du rétroéclairage des boutons</string>
+    <string name="button_timeout_summary">Délai avant l\'extinction du rétroéclairage des boutons</string>
+    <string name="button_only_when_pressed_title">Éclairer seulement à l\'appui</string>
+    <string name="button_only_when_pressed_summary">N\'éclairer les boutons que lorsqu\'ils sont appuyés (nécessite un délai)</string>
+
+    <string name="timeout_disabled">Désactivé</string>
+    <string name="timeout_1s">1 seconde</string>
+    <string name="timeout_2s">2 secondes</string>
+    <string name="timeout_5s">5 secondes</string>
+    <string name="timeout_10s">10 secondes</string>
+    <string name="timeout_always">Toujours allumé</string>
+</resources>

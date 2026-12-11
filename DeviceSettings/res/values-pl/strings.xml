@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Klawiatura i podświetlenie</string>
+
+    <string name="keyboard_category">Klawiatura</string>
+
+    <string name="keyboard_pin_input_title">Wpisywanie PIN-u z klawiatury</string>
+    <string name="keyboard_pin_input_summary">Wpisuj PIN ekranu blokady za pomocą fizycznej klawiatury</string>
+
+    <string name="show_ime_title">Zezwalaj na klawiaturę ekranową</string>
+    <string name="show_ime_summary">Pokazuj klawiaturę wirtualną, nawet gdy podłączona jest klawiatura fizyczna</string>
+
+    <string name="ime_switcher_shortcut_title">Skrót przełączania klawiatury</string>
+    <string name="ime_switcher_shortcut_summary">Kombinacja klawiszy otwierająca wybór metody wprowadzania</string>
+
+    <string name="ime_shortcut_alt_enter">Alt + Enter</string>
+    <string name="ime_shortcut_shift_space">Shift + spacja</string>
+    <string name="ime_shortcut_ctrl">Klawisz Ctrl</string>
+    <string name="ime_shortcut_sym">Klawisz SYM</string>
+
+    <string name="backlight_category">Podświetlenie</string>
+    <string name="keyboard_adaptive_brightness_title">Adaptacyjna jasność klawiatury</string>
+    <string name="keyboard_adaptive_brightness_summary">Podświetlenie klawiatury dopasowuje się do jasności ekranu i wyłącza przy jasnym ekranie</string>
+    <string name="keyboard_brightness_title">Jasność klawiatury</string>
+    <string name="keyboard_brightness_summary">Poziom jasności podświetlenia klawiatury</string>
+    <string name="button_adaptive_brightness_title">Adaptacyjna jasność przycisków</string>
+    <string name="button_adaptive_brightness_summary">Podświetlenie przycisków nawigacji dopasowuje się do jasności ekranu</string>
+    <string name="button_brightness_title">Jasność przycisków</string>
+    <string name="button_brightness_summary">Poziom jasności przycisków nawigacji</string>
+    <string name="button_timeout_title">Czas podświetlenia przycisków</string>
+    <string name="button_timeout_summary">Czas, po którym podświetlenie przycisków się wyłącza</string>
+    <string name="button_only_when_pressed_title">Podświetlaj tylko po naciśnięciu</string>
+    <string name="button_only_when_pressed_summary">Podświetlaj przyciski tylko po naciśnięciu (wymaga ustawionego czasu)</string>
+
+    <string name="timeout_disabled">Wyłączone</string>
+    <string name="timeout_1s">1 sekunda</string>
+    <string name="timeout_2s">2 sekundy</string>
+    <string name="timeout_5s">5 sekund</string>
+    <string name="timeout_10s">10 sekund</string>
+    <string name="timeout_always">Zawsze włączone</string>
+</resources>
