@@ -5,7 +5,11 @@
     <string name="keyboard_category">Teclado</string>
 
     <string name="keyboard_pin_input_title">Introducir el PIN con el teclado</string>
-    <string name="keyboard_pin_input_summary">Escribir el PIN de la pantalla de bloqueo con el teclado físico</string>
+    <string name="keyboard_pin_input_summary">Escribir el PIN de la pantalla de bloqueo y de la SIM con el teclado físico</string>
+
+    <string name="keyboard_pin_scramble_title">Diseño de PIN aleatorio</string>
+    <string name="keyboard_pin_scramble_digits">Las teclas introducen el dígito impreso en ellas</string>
+    <string name="keyboard_pin_scramble_layout">Las teclas siguen el diseño de la pantalla</string>
 
     <string name="show_ime_title">Permitir teclado en pantalla</string>
     <string name="show_ime_summary">Mostrar el teclado virtual aunque el teclado físico esté conectado</string>

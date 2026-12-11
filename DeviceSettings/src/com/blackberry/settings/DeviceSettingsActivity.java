@@ -43,6 +43,7 @@ public class DeviceSettingsActivity extends CollapsingToolbarBaseActivity {
             implements Preference.OnPreferenceChangeListener {
 
         private static final String KEY_PIN_INPUT = "keyboard_pin_input";
+        private static final String KEY_PIN_SCRAMBLE_MODE = "keyboard_pin_scramble_mode";
         private static final String KEY_SHOW_IME = "show_ime_with_hard_keyboard";
         private static final String KEY_IME_SWITCHER = "ime_switcher_shortcut";
         private static final String KEY_ADPT_KEYBOARD_BRIGHTNESS = "keyboard_adaptive_brightness";
@@ -70,6 +71,18 @@ public class DeviceSettingsActivity extends CollapsingToolbarBaseActivity {
                         "keyboard_pin_input", 1);
                 pinInput.setChecked(current == 1);
                 pinInput.setOnPreferenceChangeListener(this);
+            }
+
+            // What keys enter while the lock screen PIN layout is scrambled
+            ListPreference pinScramble = findPreference(KEY_PIN_SCRAMBLE_MODE);
+            if (pinScramble != null) {
+                int current = Settings.Secure.getInt(
+                        getContext().getContentResolver(),
+                        KEY_PIN_SCRAMBLE_MODE, 0);
+                pinScramble.setValue(String.valueOf(current));
+                pinScramble.setSummaryProvider(
+                        ListPreference.SimpleSummaryProvider.getInstance());
+                pinScramble.setOnPreferenceChangeListener(this);
             }
 
             // Show on-screen keyboard with hardware keyboard
@@ -225,6 +238,13 @@ public class DeviceSettingsActivity extends CollapsingToolbarBaseActivity {
                             getContext().getContentResolver(),
                             "keyboard_pin_input",
                             checked ? 1 : 0);
+                    return true;
+                }
+                case KEY_PIN_SCRAMBLE_MODE: {
+                    Settings.Secure.putInt(
+                            getContext().getContentResolver(),
+                            KEY_PIN_SCRAMBLE_MODE,
+                            Integer.parseInt((String) newValue));
                     return true;
                 }
                 case KEY_SHOW_IME: {

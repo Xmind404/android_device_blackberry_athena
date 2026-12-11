@@ -11,6 +11,14 @@
             android:summary="@string/keyboard_pin_input_summary"
             android:defaultValue="true" />
 
+        <ListPreference
+            android:key="keyboard_pin_scramble_mode"
+            android:title="@string/keyboard_pin_scramble_title"
+            android:entries="@array/keyboard_pin_scramble_entries"
+            android:entryValues="@array/keyboard_pin_scramble_values"
+            android:dependency="keyboard_pin_input"
+            android:defaultValue="0" />
+
         <SwitchPreference
             android:key="show_ime_with_hard_keyboard"
             android:title="@string/show_ime_title"

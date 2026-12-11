@@ -5,7 +5,11 @@
     <string name="keyboard_category">Klawiatura</string>
 
     <string name="keyboard_pin_input_title">Wpisywanie PIN-u z klawiatury</string>
-    <string name="keyboard_pin_input_summary">Wpisuj PIN ekranu blokady za pomocą fizycznej klawiatury</string>
+    <string name="keyboard_pin_input_summary">Wpisuj PIN ekranu blokady i karty SIM za pomocą fizycznej klawiatury</string>
+
+    <string name="keyboard_pin_scramble_title">Losowy układ PIN-u</string>
+    <string name="keyboard_pin_scramble_digits">Klawisze wpisują nadrukowaną na nich cyfrę</string>
+    <string name="keyboard_pin_scramble_layout">Klawisze odwzorowują układ na ekranie</string>
 
     <string name="show_ime_title">Zezwalaj na klawiaturę ekranową</string>
     <string name="show_ime_summary">Pokazuj klawiaturę wirtualną, nawet gdy podłączona jest klawiatura fizyczna</string>

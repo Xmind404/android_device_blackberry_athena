@@ -5,7 +5,11 @@
     <string name="keyboard_category">Tastatur</string>
 
     <string name="keyboard_pin_input_title">PIN-Eingabe per Tastatur</string>
-    <string name="keyboard_pin_input_summary">Sperrbildschirm-PIN über die physische Tastatur eingeben</string>
+    <string name="keyboard_pin_input_summary">Sperrbildschirm- und SIM-PIN über die physische Tastatur eingeben</string>
+
+    <string name="keyboard_pin_scramble_title">Zufälliges PIN-Layout</string>
+    <string name="keyboard_pin_scramble_digits">Tasten geben die aufgedruckte Ziffer ein</string>
+    <string name="keyboard_pin_scramble_layout">Tasten folgen dem Layout auf dem Bildschirm</string>
 
     <string name="show_ime_title">Bildschirmtastatur zulassen</string>
     <string name="show_ime_summary">Bildschirmtastatur auch bei verbundener Hardwaretastatur anzeigen</string>

@@ -5,7 +5,11 @@
     <string name="keyboard_category">Tastiera</string>
 
     <string name="keyboard_pin_input_title">Inserimento PIN da tastiera</string>
-    <string name="keyboard_pin_input_summary">Digita il PIN della schermata di blocco con la tastiera fisica</string>
+    <string name="keyboard_pin_input_summary">Digita il PIN della schermata di blocco e della SIM con la tastiera fisica</string>
+
+    <string name="keyboard_pin_scramble_title">Layout PIN casuale</string>
+    <string name="keyboard_pin_scramble_digits">I tasti inseriscono la cifra stampata su di essi</string>
+    <string name="keyboard_pin_scramble_layout">I tasti seguono il layout sullo schermo</string>
 
     <string name="show_ime_title">Consenti tastiera sullo schermo</string>
     <string name="show_ime_summary">Mostra la tastiera virtuale anche quando è collegata la tastiera fisica</string>

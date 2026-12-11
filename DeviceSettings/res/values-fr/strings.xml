@@ -5,7 +5,11 @@
     <string name="keyboard_category">Clavier</string>
 
     <string name="keyboard_pin_input_title">Saisie du code PIN au clavier</string>
-    <string name="keyboard_pin_input_summary">Saisir le code PIN de l\'écran de verrouillage avec le clavier physique</string>
+    <string name="keyboard_pin_input_summary">Saisir le code PIN de l\'écran de verrouillage et de la carte SIM avec le clavier physique</string>
+
+    <string name="keyboard_pin_scramble_title">Disposition aléatoire du code PIN</string>
+    <string name="keyboard_pin_scramble_digits">Les touches saisissent le chiffre imprimé dessus</string>
+    <string name="keyboard_pin_scramble_layout">Les touches suivent la disposition à l\'écran</string>
 
     <string name="show_ime_title">Autoriser le clavier à l\'écran</string>
     <string name="show_ime_summary">Afficher le clavier virtuel même lorsque le clavier physique est connecté</string>
