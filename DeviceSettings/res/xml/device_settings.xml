@@ -73,4 +73,29 @@
 
     </PreferenceCategory>
 
+    <PreferenceCategory
+        android:key="convenience_key_category"
+        android:title="@string/convenience_key_category">
+
+        <ListPreference
+            android:key="convenience_key_action"
+            android:title="@string/convenience_key_action_title"
+            android:entries="@array/convenience_key_action_entries"
+            android:entryValues="@array/convenience_key_action_values"
+            android:defaultValue="0" />
+
+        <ListPreference
+            android:key="convenience_key_app"
+            android:title="@string/convenience_key_app_title"
+            android:dialogTitle="@string/convenience_key_app_title" />
+
+        <Preference
+            android:key="convenience_key_assistant"
+            android:title="@string/convenience_key_assistant_title"
+            android:summary="@string/convenience_key_assistant_summary">
+            <intent android:action="android.settings.VOICE_INPUT_SETTINGS" />
+        </Preference>
+
+    </PreferenceCategory>
+
 </PreferenceScreen>

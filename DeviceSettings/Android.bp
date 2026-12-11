@@ -6,6 +6,9 @@ android_app {
     certificate: "platform",
     platform_apis: true,
     system_ext_specific: true,
+    optimize: {
+        proguard_flags_files: ["proguard.flags"],
+    },
     static_libs: [
         "androidx.preference_preference",
         "com.google.android.material_material",

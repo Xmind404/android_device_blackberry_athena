@@ -1,0 +1,5 @@
+# Loaded by name into system_server through config_deviceKeyHandlerClasses
+-keep class com.blackberry.settings.ConvenienceKeyHandler {
+    public <init>(android.content.Context);
+    public *;
+}

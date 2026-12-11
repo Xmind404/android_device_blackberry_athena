@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="device_settings_summary">Klawiatura i podświetlenie</string>
+    <string name="device_settings_summary">Klawiatura, podświetlenie i klawisz Convenience</string>
 
     <string name="keyboard_category">Klawiatura</string>
 
@@ -38,4 +38,16 @@
     <string name="timeout_5s">5 sekund</string>
     <string name="timeout_10s">10 sekund</string>
     <string name="timeout_always">Zawsze włączone</string>
+
+    <string name="convenience_key_category">Klawisz Convenience</string>
+    <string name="convenience_key_action_title">Po naciśnięciu</string>
+    <string name="convenience_key_action_assistant">Otwórz asystenta cyfrowego</string>
+    <string name="convenience_key_action_app">Otwórz aplikację</string>
+    <string name="convenience_key_action_wallet">Otwórz Portfel</string>
+    <string name="convenience_key_action_screenshot">Zrób zrzut ekranu</string>
+    <string name="convenience_key_action_nothing">Nic nie rób</string>
+    <string name="convenience_key_app_title">Aplikacja do otwarcia</string>
+    <string name="convenience_key_app_none">Nie wybrano aplikacji</string>
+    <string name="convenience_key_assistant_title">Domyślny asystent cyfrowy</string>
+    <string name="convenience_key_assistant_summary">Wybierz aplikację asystenta, którą otwiera klawisz</string>
 </resources>

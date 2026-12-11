@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="device_settings_summary">Tastatur und Beleuchtung</string>
+    <string name="device_settings_summary">Tastatur, Beleuchtung und Komforttaste</string>
 
     <string name="keyboard_category">Tastatur</string>
 
@@ -38,4 +38,16 @@
     <string name="timeout_5s">5 Sekunden</string>
     <string name="timeout_10s">10 Sekunden</string>
     <string name="timeout_always">Immer an</string>
+
+    <string name="convenience_key_category">Komforttaste</string>
+    <string name="convenience_key_action_title">Beim Drücken</string>
+    <string name="convenience_key_action_assistant">Digitalen Assistenten öffnen</string>
+    <string name="convenience_key_action_app">App öffnen</string>
+    <string name="convenience_key_action_wallet">Wallet öffnen</string>
+    <string name="convenience_key_action_screenshot">Screenshot aufnehmen</string>
+    <string name="convenience_key_action_nothing">Nichts tun</string>
+    <string name="convenience_key_app_title">Zu öffnende App</string>
+    <string name="convenience_key_app_none">Keine App ausgewählt</string>
+    <string name="convenience_key_assistant_title">Standard-Assistent</string>
+    <string name="convenience_key_assistant_summary">Assistenten-App wählen, die die Taste öffnet</string>
 </resources>

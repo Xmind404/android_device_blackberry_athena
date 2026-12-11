@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="device_settings_summary">Tastiera e retroilluminazione</string>
+    <string name="device_settings_summary">Tastiera, retroilluminazione e tasto di scelta rapida</string>
 
     <string name="keyboard_category">Tastiera</string>
 
@@ -38,4 +38,16 @@
     <string name="timeout_5s">5 secondi</string>
     <string name="timeout_10s">10 secondi</string>
     <string name="timeout_always">Sempre acceso</string>
+
+    <string name="convenience_key_category">Tasto di scelta rapida</string>
+    <string name="convenience_key_action_title">Alla pressione</string>
+    <string name="convenience_key_action_assistant">Apri l\'assistente digitale</string>
+    <string name="convenience_key_action_app">Apri un\'app</string>
+    <string name="convenience_key_action_wallet">Apri Wallet</string>
+    <string name="convenience_key_action_screenshot">Acquisisci uno screenshot</string>
+    <string name="convenience_key_action_nothing">Non fare nulla</string>
+    <string name="convenience_key_app_title">App da aprire</string>
+    <string name="convenience_key_app_none">Nessuna app selezionata</string>
+    <string name="convenience_key_assistant_title">Assistente digitale predefinito</string>
+    <string name="convenience_key_assistant_summary">Scegli l\'app di assistenza aperta dal tasto</string>
 </resources>

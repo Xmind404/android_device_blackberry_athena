@@ -5,6 +5,9 @@
 
 package com.blackberry.settings;
 
+import android.content.Intent;
+import android.content.pm.PackageManager;
+import android.content.pm.ResolveInfo;
 import android.os.Bundle;
 import android.provider.Settings;
 
@@ -15,6 +18,12 @@ import androidx.preference.Preference;
 import androidx.preference.PreferenceFragmentCompat;
 import androidx.preference.SeekBarPreference;
 import androidx.preference.SwitchPreference;
+
+import java.text.Collator;
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
 
 public class DeviceSettingsActivity extends CollapsingToolbarBaseActivity {
 
@@ -42,6 +51,12 @@ public class DeviceSettingsActivity extends CollapsingToolbarBaseActivity {
         private static final String KEY_BUTTON_BRIGHTNESS = "button_brightness";
         private static final String KEY_BUTTON_TIMEOUT = "button_timeout";
         private static final String KEY_BUTTON_ONLY_PRESSED = "button_only_when_pressed";
+        private static final String KEY_CONVENIENCE_ACTION = "convenience_key_action";
+        private static final String KEY_CONVENIENCE_APP = "convenience_key_app";
+        private static final String KEY_CONVENIENCE_ASSISTANT = "convenience_key_assistant";
+
+        private ListPreference mConvenienceApp;
+        private Preference mConvenienceAssistant;
 
         @Override
         public void onCreatePreferences(Bundle savedInstanceState, String rootKey) {
@@ -138,6 +153,65 @@ public class DeviceSettingsActivity extends CollapsingToolbarBaseActivity {
                 btnPressed.setChecked(current == 1);
                 btnPressed.setOnPreferenceChangeListener(this);
             }
+
+            // Convenience key
+            ListPreference convenienceAction = findPreference(KEY_CONVENIENCE_ACTION);
+            mConvenienceApp = findPreference(KEY_CONVENIENCE_APP);
+            mConvenienceAssistant = findPreference(KEY_CONVENIENCE_ASSISTANT);
+            if (convenienceAction != null && mConvenienceApp != null
+                    && mConvenienceAssistant != null) {
+                int action = Settings.Secure.getInt(
+                        getContext().getContentResolver(),
+                        ConvenienceKey.SETTING_ACTION, ConvenienceKey.ACTION_ASSISTANT);
+                convenienceAction.setValue(String.valueOf(action));
+                convenienceAction.setSummaryProvider(
+                        ListPreference.SimpleSummaryProvider.getInstance());
+                convenienceAction.setOnPreferenceChangeListener(this);
+
+                loadLaunchableApps(mConvenienceApp);
+                mConvenienceApp.setValue(Settings.Secure.getString(
+                        getContext().getContentResolver(), ConvenienceKey.SETTING_APP));
+                // App labels may contain '%', don't let ListPreference format them
+                mConvenienceApp.setSummaryProvider(preference -> {
+                    CharSequence entry = ((ListPreference) preference).getEntry();
+                    return entry != null ? entry : getString(R.string.convenience_key_app_none);
+                });
+                mConvenienceApp.setOnPreferenceChangeListener(this);
+
+                updateConvenienceKeyVisibility(action);
+            }
+        }
+
+        /** Offer every app that has a launcher icon, sorted by name. */
+        private void loadLaunchableApps(ListPreference preference) {
+            PackageManager pm = getContext().getPackageManager();
+            Intent launcher = new Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_LAUNCHER);
+            Map<String, String> labels = new HashMap<>();
+            for (ResolveInfo info : pm.queryIntentActivities(launcher, 0)) {
+                String packageName = info.activityInfo.packageName;
+                if (!labels.containsKey(packageName)) {
+                    labels.put(packageName,
+                            info.activityInfo.applicationInfo.loadLabel(pm).toString());
+                }
+            }
+
+            List<String> packages = new ArrayList<>(labels.keySet());
+            Collator collator = Collator.getInstance();
+            packages.sort((a, b) -> collator.compare(labels.get(a), labels.get(b)));
+
+            CharSequence[] entries = new CharSequence[packages.size()];
+            CharSequence[] values = new CharSequence[packages.size()];
+            for (int i = 0; i < packages.size(); i++) {
+                entries[i] = labels.get(packages.get(i));
+                values[i] = packages.get(i);
+            }
+            preference.setEntries(entries);
+            preference.setEntryValues(values);
+        }
+
+        private void updateConvenienceKeyVisibility(int action) {
+            mConvenienceApp.setVisible(action == ConvenienceKey.ACTION_APP);
+            mConvenienceAssistant.setVisible(action == ConvenienceKey.ACTION_ASSISTANT);
         }
 
         @Override
@@ -217,6 +291,20 @@ public class DeviceSettingsActivity extends CollapsingToolbarBaseActivity {
                             getContext().getContentResolver(),
                             "button_backlight_only_when_pressed",
                             checked ? 1 : 0);
+                    return true;
+                }
+                case KEY_CONVENIENCE_ACTION: {
+                    int value = Integer.parseInt((String) newValue);
+                    Settings.Secure.putInt(
+                            getContext().getContentResolver(),
+                            ConvenienceKey.SETTING_ACTION, value);
+                    updateConvenienceKeyVisibility(value);
+                    return true;
+                }
+                case KEY_CONVENIENCE_APP: {
+                    Settings.Secure.putString(
+                            getContext().getContentResolver(),
+                            ConvenienceKey.SETTING_APP, (String) newValue);
                     return true;
                 }
             }

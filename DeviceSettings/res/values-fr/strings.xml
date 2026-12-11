@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="device_settings_summary">Clavier et rétroéclairage</string>
+    <string name="device_settings_summary">Clavier, rétroéclairage et touche de raccourci</string>
 
     <string name="keyboard_category">Clavier</string>
 
@@ -38,4 +38,16 @@
     <string name="timeout_5s">5 secondes</string>
     <string name="timeout_10s">10 secondes</string>
     <string name="timeout_always">Toujours allumé</string>
+
+    <string name="convenience_key_category">Touche de raccourci</string>
+    <string name="convenience_key_action_title">À l\'appui</string>
+    <string name="convenience_key_action_assistant">Ouvrir l\'assistant numérique</string>
+    <string name="convenience_key_action_app">Ouvrir une application</string>
+    <string name="convenience_key_action_wallet">Ouvrir Wallet</string>
+    <string name="convenience_key_action_screenshot">Faire une capture d\'écran</string>
+    <string name="convenience_key_action_nothing">Ne rien faire</string>
+    <string name="convenience_key_app_title">Application à ouvrir</string>
+    <string name="convenience_key_app_none">Aucune application sélectionnée</string>
+    <string name="convenience_key_assistant_title">Assistant numérique par défaut</string>
+    <string name="convenience_key_assistant_summary">Choisir l\'application d\'assistance ouverte par la touche</string>
 </resources>

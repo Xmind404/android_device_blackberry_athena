@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="device_settings_summary">Teclado y retroiluminación</string>
+    <string name="device_settings_summary">Teclado, retroiluminación y tecla de acceso rápido</string>
 
     <string name="keyboard_category">Teclado</string>
 
@@ -38,4 +38,16 @@
     <string name="timeout_5s">5 segundos</string>
     <string name="timeout_10s">10 segundos</string>
     <string name="timeout_always">Siempre encendido</string>
+
+    <string name="convenience_key_category">Tecla de acceso rápido</string>
+    <string name="convenience_key_action_title">Al pulsar</string>
+    <string name="convenience_key_action_assistant">Abrir el asistente digital</string>
+    <string name="convenience_key_action_app">Abrir una aplicación</string>
+    <string name="convenience_key_action_wallet">Abrir Wallet</string>
+    <string name="convenience_key_action_screenshot">Hacer una captura de pantalla</string>
+    <string name="convenience_key_action_nothing">No hacer nada</string>
+    <string name="convenience_key_app_title">Aplicación que se abre</string>
+    <string name="convenience_key_app_none">Ninguna aplicación seleccionada</string>
+    <string name="convenience_key_assistant_title">Asistente digital predeterminado</string>
+    <string name="convenience_key_assistant_summary">Elegir la aplicación de asistente que abre la tecla</string>
 </resources>
