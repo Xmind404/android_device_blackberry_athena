@@ -54,4 +54,11 @@
     <string name="convenience_key_app_none">Keine App ausgewählt</string>
     <string name="convenience_key_assistant_title">Standard-Assistent</string>
     <string name="convenience_key_assistant_summary">Assistenten-App wählen, die die Taste öffnet</string>
+
+    <!-- Play Integrity -->
+    <string name="play_integrity_category">Play Integrity</string>
+    <string name="play_integrity_mode_title">Überprüfungsmodus</string>
+    <string name="play_integrity_mode_attestation">Geräteattestierung</string>
+    <string name="play_integrity_mode_legacy">Kompatibilität mit Android 12</string>
+    <string name="play_integrity_mode_summary">%s. Nach einer Änderung das Telefon neu starten.</string>
 </resources>

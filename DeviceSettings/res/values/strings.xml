@@ -56,4 +56,11 @@
     <string name="convenience_key_app_none">No app selected</string>
     <string name="convenience_key_assistant_title">Default digital assistant</string>
     <string name="convenience_key_assistant_summary">Choose which assistant app the key opens</string>
+
+    <!-- Play Integrity -->
+    <string name="play_integrity_category">Play Integrity</string>
+    <string name="play_integrity_mode_title">Verification mode</string>
+    <string name="play_integrity_mode_attestation">Device attestation</string>
+    <string name="play_integrity_mode_legacy">Android 12 compatibility</string>
+    <string name="play_integrity_mode_summary">%s. Restart the phone after changing it.</string>
 </resources>

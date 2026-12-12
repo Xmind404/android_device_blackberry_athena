@@ -54,4 +54,11 @@
     <string name="convenience_key_app_none">Nie wybrano aplikacji</string>
     <string name="convenience_key_assistant_title">Domyślny asystent cyfrowy</string>
     <string name="convenience_key_assistant_summary">Wybierz aplikację asystenta, którą otwiera klawisz</string>
+
+    <!-- Play Integrity -->
+    <string name="play_integrity_category">Play Integrity</string>
+    <string name="play_integrity_mode_title">Tryb weryfikacji</string>
+    <string name="play_integrity_mode_attestation">Atestacja urządzenia</string>
+    <string name="play_integrity_mode_legacy">Zgodność z Androidem 12</string>
+    <string name="play_integrity_mode_summary">%s. Po zmianie uruchom telefon ponownie.</string>
 </resources>

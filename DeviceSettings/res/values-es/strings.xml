@@ -54,4 +54,11 @@
     <string name="convenience_key_app_none">Ninguna aplicación seleccionada</string>
     <string name="convenience_key_assistant_title">Asistente digital predeterminado</string>
     <string name="convenience_key_assistant_summary">Elegir la aplicación de asistente que abre la tecla</string>
+
+    <!-- Play Integrity -->
+    <string name="play_integrity_category">Play Integrity</string>
+    <string name="play_integrity_mode_title">Modo de verificación</string>
+    <string name="play_integrity_mode_attestation">Atestación del dispositivo</string>
+    <string name="play_integrity_mode_legacy">Compatibilidad con Android 12</string>
+    <string name="play_integrity_mode_summary">%s. Reinicia el teléfono después de cambiarlo.</string>
 </resources>
