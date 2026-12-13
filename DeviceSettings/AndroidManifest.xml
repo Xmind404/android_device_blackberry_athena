@@ -15,7 +15,7 @@
 
     <application
         android:label="@string/device_settings_title"
-        android:icon="@drawable/ic_keyboard"
+        android:icon="@drawable/ic_blackberry"
         android:theme="@style/Theme.SubSettingsBase"
         android:supportsRtl="true">
 
@@ -35,7 +35,7 @@
                 android:resource="@string/device_settings_summary" />
             <meta-data
                 android:name="com.android.settings.icon"
-                android:resource="@drawable/ic_keyboard" />
+                android:resource="@drawable/ic_blackberry" />
             <meta-data
                 android:name="com.android.settings.icon_tintable"
                 android:value="true" />
