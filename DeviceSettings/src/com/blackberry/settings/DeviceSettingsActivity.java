@@ -44,7 +44,6 @@ public class DeviceSettingsActivity extends CollapsingToolbarBaseActivity {
 
         private static final String KEY_PIN_INPUT = "keyboard_pin_input";
         private static final String KEY_PIN_SCRAMBLE_MODE = "keyboard_pin_scramble_mode";
-        private static final String KEY_PLAY_INTEGRITY_MODE = "play_integrity_mode";
         private static final String KEY_SHOW_IME = "show_ime_with_hard_keyboard";
         private static final String KEY_IME_SWITCHER = "ime_switcher_shortcut";
         private static final String KEY_ADPT_KEYBOARD_BRIGHTNESS = "keyboard_adaptive_brightness";
@@ -72,19 +71,6 @@ public class DeviceSettingsActivity extends CollapsingToolbarBaseActivity {
                         "keyboard_pin_input", 1);
                 pinInput.setChecked(current == 1);
                 pinInput.setOnPreferenceChangeListener(this);
-            }
-
-            // How the key attestation is handled for Play Integrity
-            ListPreference playIntegrity = findPreference(KEY_PLAY_INTEGRITY_MODE);
-            if (playIntegrity != null) {
-                int current = Settings.Global.getInt(
-                        getContext().getContentResolver(),
-                        KEY_PLAY_INTEGRITY_MODE, 0);
-                playIntegrity.setValue(String.valueOf(current));
-                playIntegrity.setSummaryProvider(preference -> getString(
-                        R.string.play_integrity_mode_summary,
-                        ((ListPreference) preference).getEntry()));
-                playIntegrity.setOnPreferenceChangeListener(this);
             }
 
             // What keys enter while the lock screen PIN layout is scrambled
@@ -254,14 +240,6 @@ public class DeviceSettingsActivity extends CollapsingToolbarBaseActivity {
                             checked ? 1 : 0);
                     return true;
                 }
-                case KEY_PLAY_INTEGRITY_MODE: {
-                    Settings.Global.putInt(
-                            getContext().getContentResolver(),
-                            KEY_PLAY_INTEGRITY_MODE,
-                            Integer.parseInt((String) newValue));
-                    return true;
-                }
-
                 case KEY_PIN_SCRAMBLE_MODE: {
                     Settings.Secure.putInt(
                             getContext().getContentResolver(),

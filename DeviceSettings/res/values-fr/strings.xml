@@ -54,11 +54,4 @@
     <string name="convenience_key_app_none">Aucune application sélectionnée</string>
     <string name="convenience_key_assistant_title">Assistant numérique par défaut</string>
     <string name="convenience_key_assistant_summary">Choisir l\'application d\'assistance ouverte par la touche</string>
-
-    <!-- Play Integrity -->
-    <string name="play_integrity_category">Play Integrity</string>
-    <string name="play_integrity_mode_title">Mode de vérification</string>
-    <string name="play_integrity_mode_attestation">Attestation de l\'appareil</string>
-    <string name="play_integrity_mode_legacy">Compatibilité Android 12</string>
-    <string name="play_integrity_mode_summary">%s. Redémarrez le téléphone après modification.</string>
 </resources>

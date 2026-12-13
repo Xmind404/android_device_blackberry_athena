@@ -59,15 +59,4 @@
         <item>3</item>
         <item>4</item>
     </string-array>
-
-    <string-array name="play_integrity_mode_entries">
-        <item>@string/play_integrity_mode_attestation</item>
-        <item>@string/play_integrity_mode_legacy</item>
-    </string-array>
-
-    <!-- Settings.Global play_integrity_mode, read by PlayIntegrityHelper in frameworks/base -->
-    <string-array name="play_integrity_mode_values" translatable="false">
-        <item>0</item>
-        <item>1</item>
-    </string-array>
 </resources>
