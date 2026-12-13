@@ -19,6 +19,7 @@ import android.util.Log;
 import android.view.KeyEvent;
 import android.view.WindowManager;
 
+import com.android.internal.os.BackgroundThread;
 import com.android.internal.os.DeviceKeyHandler;
 import com.android.internal.util.ScreenshotHelper;
 
@@ -35,6 +36,7 @@ public class ConvenienceKeyHandler implements DeviceKeyHandler {
     private final Context mContext;
     private final Handler mHandler;
     private final PowerManager mPowerManager;
+    private final ConvenienceKeyFunctions mFunctions;
     private ScreenshotHelper mScreenshotHelper;
 
     /** Action to run when the key comes up, or -1 if the key down was left to the system. */
@@ -44,6 +46,7 @@ public class ConvenienceKeyHandler implements DeviceKeyHandler {
         mContext = context;
         mHandler = new Handler(Looper.getMainLooper());
         mPowerManager = context.getSystemService(PowerManager.class);
+        mFunctions = new ConvenienceKeyFunctions(context, BackgroundThread.getHandler());
     }
 
     @Override
@@ -89,6 +92,11 @@ public class ConvenienceKeyHandler implements DeviceKeyHandler {
                 break;
             case ConvenienceKey.ACTION_SCREENSHOT:
                 takeScreenshot();
+                break;
+            case ConvenienceKey.ACTION_FUNCTION:
+                final String function =
+                        ConvenienceKey.getFunction(mContext.getContentResolver(), userId);
+                BackgroundThread.getHandler().post(() -> mFunctions.run(function, userId));
                 break;
             case ConvenienceKey.ACTION_NOTHING:
             default:

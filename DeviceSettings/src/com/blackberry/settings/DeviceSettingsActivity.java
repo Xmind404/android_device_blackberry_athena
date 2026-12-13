@@ -9,6 +9,7 @@ import android.content.Intent;
 import android.content.pm.PackageManager;
 import android.content.pm.ResolveInfo;
 import android.os.Bundle;
+import android.os.UserHandle;
 import android.provider.Settings;
 
 import com.android.settingslib.collapsingtoolbar.CollapsingToolbarBaseActivity;
@@ -54,9 +55,11 @@ public class DeviceSettingsActivity extends CollapsingToolbarBaseActivity {
         private static final String KEY_BUTTON_ONLY_PRESSED = "button_only_when_pressed";
         private static final String KEY_CONVENIENCE_ACTION = "convenience_key_action";
         private static final String KEY_CONVENIENCE_APP = "convenience_key_app";
+        private static final String KEY_CONVENIENCE_FUNCTION = "convenience_key_function";
         private static final String KEY_CONVENIENCE_ASSISTANT = "convenience_key_assistant";
 
         private ListPreference mConvenienceApp;
+        private ListPreference mConvenienceFunction;
         private Preference mConvenienceAssistant;
 
         @Override
@@ -170,9 +173,10 @@ public class DeviceSettingsActivity extends CollapsingToolbarBaseActivity {
             // Convenience key
             ListPreference convenienceAction = findPreference(KEY_CONVENIENCE_ACTION);
             mConvenienceApp = findPreference(KEY_CONVENIENCE_APP);
+            mConvenienceFunction = findPreference(KEY_CONVENIENCE_FUNCTION);
             mConvenienceAssistant = findPreference(KEY_CONVENIENCE_ASSISTANT);
             if (convenienceAction != null && mConvenienceApp != null
-                    && mConvenienceAssistant != null) {
+                    && mConvenienceFunction != null && mConvenienceAssistant != null) {
                 int action = Settings.Secure.getInt(
                         getContext().getContentResolver(),
                         ConvenienceKey.SETTING_ACTION, ConvenienceKey.ACTION_ASSISTANT);
@@ -190,6 +194,12 @@ public class DeviceSettingsActivity extends CollapsingToolbarBaseActivity {
                     return entry != null ? entry : getString(R.string.convenience_key_app_none);
                 });
                 mConvenienceApp.setOnPreferenceChangeListener(this);
+
+                mConvenienceFunction.setValue(ConvenienceKey.getFunction(
+                        getContext().getContentResolver(), UserHandle.myUserId()));
+                mConvenienceFunction.setSummaryProvider(
+                        ListPreference.SimpleSummaryProvider.getInstance());
+                mConvenienceFunction.setOnPreferenceChangeListener(this);
 
                 updateConvenienceKeyVisibility(action);
             }
@@ -224,6 +234,7 @@ public class DeviceSettingsActivity extends CollapsingToolbarBaseActivity {
 
         private void updateConvenienceKeyVisibility(int action) {
             mConvenienceApp.setVisible(action == ConvenienceKey.ACTION_APP);
+            mConvenienceFunction.setVisible(action == ConvenienceKey.ACTION_FUNCTION);
             mConvenienceAssistant.setVisible(action == ConvenienceKey.ACTION_ASSISTANT);
         }
 
@@ -325,6 +336,12 @@ public class DeviceSettingsActivity extends CollapsingToolbarBaseActivity {
                     Settings.Secure.putString(
                             getContext().getContentResolver(),
                             ConvenienceKey.SETTING_APP, (String) newValue);
+                    return true;
+                }
+                case KEY_CONVENIENCE_FUNCTION: {
+                    Settings.Secure.putString(
+                            getContext().getContentResolver(),
+                            ConvenienceKey.SETTING_FUNCTION, (String) newValue);
                     return true;
                 }
             }

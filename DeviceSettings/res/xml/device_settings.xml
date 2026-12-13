@@ -97,6 +97,14 @@
             android:title="@string/convenience_key_app_title"
             android:dialogTitle="@string/convenience_key_app_title" />
 
+        <ListPreference
+            android:key="convenience_key_function"
+            android:title="@string/convenience_key_function_title"
+            android:dialogTitle="@string/convenience_key_function_title"
+            android:entries="@array/convenience_key_function_entries"
+            android:entryValues="@array/convenience_key_function_values"
+            android:defaultValue="flashlight" />
+
         <Preference
             android:key="convenience_key_assistant"
             android:title="@string/convenience_key_assistant_title"

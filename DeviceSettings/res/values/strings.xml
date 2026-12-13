@@ -49,11 +49,31 @@
     <string name="convenience_key_action_title">When pressed</string>
     <string name="convenience_key_action_assistant">Open digital assistant</string>
     <string name="convenience_key_action_app">Open an app</string>
+    <string name="convenience_key_action_function">Toggle a function</string>
     <string name="convenience_key_action_wallet">Open Wallet</string>
     <string name="convenience_key_action_screenshot">Take a screenshot</string>
     <string name="convenience_key_action_nothing">Do nothing</string>
     <string name="convenience_key_app_title">App to open</string>
     <string name="convenience_key_app_none">No app selected</string>
+    <string name="convenience_key_function_title">Function to toggle</string>
+    <string name="convenience_key_function_flashlight">Flashlight</string>
+    <string name="convenience_key_function_silent">Silent mode</string>
+    <string name="convenience_key_function_dnd">Do Not Disturb</string>
+    <string name="convenience_key_function_play_pause">Play or pause media</string>
+    <string name="convenience_key_function_airplane">Airplane mode</string>
+    <string name="convenience_key_function_wifi">Wi-Fi</string>
+    <string name="convenience_key_function_bluetooth" translatable="false">Bluetooth</string>
+    <string name="convenience_key_function_mobile_data">Mobile data</string>
+    <string name="convenience_key_function_auto_rotate">Auto-rotate</string>
+    <string name="convenience_key_function_dark_theme">Dark theme</string>
+    <string name="convenience_key_function_screen_off">Turn off the screen</string>
+    <string name="convenience_key_function_battery_saver">Battery Saver</string>
+    <string name="convenience_key_function_touchpad">Keyboard touchpad</string>
+    <!-- Shown after pressing the key. %1$s is the name of the function, e.g. "Flashlight: on" -->
+    <string name="convenience_key_function_on">%1$s: on</string>
+    <string name="convenience_key_function_off">%1$s: off</string>
+    <string name="convenience_key_function_unavailable">%1$s: not available right now</string>
+    <string name="convenience_key_function_locked">%1$s: unlock the phone first</string>
     <string name="convenience_key_assistant_title">Default digital assistant</string>
     <string name="convenience_key_assistant_summary">Choose which assistant app the key opens</string>
 </resources>
